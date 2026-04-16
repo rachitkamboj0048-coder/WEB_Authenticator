@@ -1,0 +1,16 @@
+protocol_type,duration,packet_count,byte_count,error_rate,connection_count,label
+tcp,1,10,800,0.01,2,normal
+udp,2,220,24000,0.22,25,dos
+icmp,3,120,9800,0.18,18,probe
+tcp,4,35,4000,0.12,7,r2l
+tcp,6,24,3000,0.10,5,u2r
+udp,1,15,1200,0.02,3,normal
+tcp,3,210,22000,0.30,20,dos
+icmp,2,110,9200,0.19,16,probe
+tcp,5,28,3500,0.14,8,r2l
+tcp,7,20,2800,0.11,6,u2r
+udp,1,18,1300,0.02,3,normal
+tcp,2,230,26000,0.28,26,dos
+icmp,3,125,10000,0.2,19,probe
+tcp,4,30,3900,0.13,7,r2l
+tcp,6,22,2900,0.1,5,u2r

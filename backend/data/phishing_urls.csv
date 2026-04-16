@@ -1,0 +1,9 @@
+url_length,special_char_count,has_ip_address,uses_https,subdomain_count,domain_age_days,label
+24,5,0,1,0,2200,0
+78,19,1,0,3,60,1
+62,15,0,0,2,140,1
+30,6,0,1,1,3000,0
+90,23,1,0,4,45,1
+34,7,0,1,0,1900,0
+56,12,0,1,2,1600,0
+85,21,1,0,3,75,1
