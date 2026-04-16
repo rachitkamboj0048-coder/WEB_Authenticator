@@ -25,3 +25,6 @@ venv.bak/
 
 ml/artifacts/
 *.pkl
+
+backend/data/
+*.csv
